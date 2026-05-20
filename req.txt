@@ -1,0 +1,13 @@
+streamlit
+pandas
+sqlalchemy
+pymysql 
+langchain
+langchain-community
+openai
+google-generativeai
+plotly
+matplotlib
+python
+dotenv
+ollma
